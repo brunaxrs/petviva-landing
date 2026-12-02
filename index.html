@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<!-- PetViva Pet Shop - Landing page | Projeto Desenvolvimento Web 1 (QI Faculdade) | LeadUp Digital -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PetViva Pet Shop | Banho, tosa e tudo para o seu pet</title>
+  <meta name="description" content="Banho e tosa, produtos e acessórios para cães e gatos. Ganhe 15% OFF no 1º banho na PetViva Pet Shop.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- RF06: menu com links âncora -->
+<header class="topo">
+  <div class="container barra">
+    <a href="#inicio" class="logo" aria-label="PetViva, ir ao início"><span class="logo-icone" aria-hidden="true">🐾</span>Pet<span>Viva</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato" class="btn btn-pequeno">Quero desconto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- RF01: identidade e apresentação -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grade">
+      <div>
+        <h1>Cuidados, amor e <em>bem-estar</em> para o seu melhor amigo!</h1>
+        <p class="lead">Banho, tosa, carinho e tudo que seu pet precisa para viver mais feliz e saudável, do jeitinho que ele merece.</p>
+        <div class="hero-acoes">
+          <a href="#contato" class="btn">Agendar banho e tosa</a>
+          <span class="prova"><strong>+500</strong> pets felizes</span>
+        </div>
+      </div>
+      <figure class="hero-foto foto" data-emoji="🐶">
+        <img src="img/hero.jpg" alt="Cachorro golden retriever feliz após o banho">
+        <figcaption class="selo"><strong>98%</strong> de clientes satisfeitos</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- RF02: catálogo de serviços -->
+  <section id="servicos" class="secao">
+    <div class="container">
+      <h2>Carinho que se transforma em cuidado</h2>
+      <p class="sub">Serviços pensados para deixar seu pet limpinho, saudável e muito feliz.</p>
+      <div class="grade g4">
+        <article class="cartao"><span class="icone" aria-hidden="true">🛁</span><h3>Banho relaxante</h3><p>Limpeza profunda com produtos suaves, água na temperatura ideal e muito carinho.</p></article>
+        <article class="cartao"><span class="icone" aria-hidden="true">✂️</span><h3>Tosa higiênica</h3><p>Cuidado delicado para manter seu pet confortável, limpinho e cheio de estilo.</p></article>
+        <article class="cartao"><span class="icone" aria-hidden="true">✨</span><h3>Hidratação</h3><p>Tratamento nutritivo que devolve maciez, brilho e saúde à pelagem do seu pet.</p></article>
+        <article class="cartao"><span class="icone" aria-hidden="true">🚗</span><h3>Táxi Dog</h3><p>Buscamos e levamos seu melhor amigo com segurança, pontualidade e conforto.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RF10: categorias de produtos -->
+  <section id="produtos" class="secao fundo">
+    <div class="container">
+      <h2>Tudo para o seu pet amar</h2>
+      <p class="sub">Produtos e acessórios para cães e gatos, selecionados com qualidade, segurança e muito bom gosto.</p>
+      <div class="grade g4">
+        <article class="cartao produto"><span class="icone" aria-hidden="true">🍖</span><h3>Ração premium</h3><p>Nutrição completa para cada fase da vida.</p></article>
+        <article class="cartao produto"><span class="icone" aria-hidden="true">🦮</span><h3>Coleiras e guias</h3><p>Passeios seguros e cheios de estilo.</p></article>
+        <article class="cartao produto"><span class="icone" aria-hidden="true">🎾</span><h3>Brinquedos</h3><p>Estímulo e alegria para todos os portes.</p></article>
+        <article class="cartao produto"><span class="icone" aria-hidden="true">🛏️</span><h3>Camas e conforto</h3><p>Descanso gostoso que seu pet merece.</p></article>
+      </div>
+      <p class="centro"><a class="btn btn-contorno" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20produtos%20da%20PetViva." target="_blank" rel="noopener">Consultar no WhatsApp</a></p>
+    </div>
+  </section>
+
+  <section id="diferenciais" class="secao">
+    <div class="container">
+      <h2>Aqui, seu pet é parte da família</h2>
+      <p class="sub">Mais do que banho e tosa: uma experiência tranquila, segura e cheia de afeto para você e seu melhor amigo.</p>
+      <ul class="grade g3 lista">
+        <li><h3>Cuidado individualizado</h3><p>Respeitamos o jeitinho, os limites e as necessidades de cada pet.</p></li>
+        <li><h3>Equipe experiente e segura</h3><p>Profissionais treinados, ambiente higienizado e produtos de alta qualidade.</p></li>
+        <li><h3>Praticidade para sua rotina</h3><p>Agendamento fácil, horários flexíveis e serviço de Táxi Dog.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RF08: galeria (troque as fotos em img/) -->
+  <section id="galeria" class="secao fundo">
+    <div class="container">
+      <h2>Nossos clientes de patinhas</h2>
+      <p class="sub">Alguns dos pets que passaram por aqui e saíram cheirosos.</p>
+      <div class="grade g4 galeria">
+        <figure class="foto" data-emoji="🐕"><img src="img/galeria-1.jpg" alt="Cachorro de pelo caramelo depois da tosa" loading="lazy"></figure>
+        <figure class="foto" data-emoji="🐈"><img src="img/galeria-2.jpg" alt="Gato sentado após o banho" loading="lazy"></figure>
+        <figure class="foto" data-emoji="🐩"><img src="img/galeria-3.jpg" alt="Poodle com pelagem recém-tosada" loading="lazy"></figure>
+        <figure class="foto" data-emoji="🏠"><img src="img/galeria-4.jpg" alt="Espaço de banho e tosa da PetViva" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- RF07: depoimentos -->
+  <section id="depoimentos" class="secao">
+    <div class="container">
+      <h2>Histórias de amor em cada avaliação</h2>
+      <p class="sub">A confiança de quem já faz parte da família PetViva.</p>
+      <div class="grade g3">
+        <blockquote class="cartao"><p class="estrelas" aria-label="5 estrelas">★★★★★</p><p>“O Bento sempre volta cheiroso, feliz e super tranquilo. Dá para sentir o carinho da equipe em cada detalhe!”</p><footer><strong>Ana Martins</strong> · Tutora do Bento</footer></blockquote>
+        <blockquote class="cartao"><p class="estrelas" aria-label="5 estrelas">★★★★★</p><p>“Atendimento impecável e muito pontual. A Mel ama chegar na PetViva e isso diz tudo para mim.”</p><footer><strong>Rafael Costa</strong> · Tutor da Mel</footer></blockquote>
+        <blockquote class="cartao"><p class="estrelas" aria-label="5 estrelas">★★★★★</p><p>“O melhor banho e tosa da região. A equipe é atenciosa e o resultado fica sempre maravilhoso!”</p><footer><strong>Juliana Prado</strong> · Tutora do Fisquinho</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- RF03 e RF05: captação de leads com validação -->
+  <section id="contato" class="oferta">
+    <div class="container oferta-grade">
+      <div>
+        <p class="selo-oferta">Oferta de boas-vindas</p>
+        <h2>Ganhe 15% OFF no 1º banho!</h2>
+        <p class="lead">Preencha seus dados e nossa equipe entrará em contato para cuidar do seu pet com todo carinho. Válido para novos clientes.</p>
+      </div>
+      <form id="formLead" class="form" novalidate>
+        <div class="campo"><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required><small class="erro" id="erro-nome" role="alert"></small></div>
+        <div class="campo"><label for="telefone">Telefone / WhatsApp</label><input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999" required><small class="erro" id="erro-telefone" role="alert"></small></div>
+        <div class="campo"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" required><small class="erro" id="erro-email" role="alert"></small></div>
+        <div class="campo"><label for="servico">Serviço de interesse</label>
+          <select id="servico" name="servico" required>
+            <option value="">Qual serviço você procura?</option>
+            <option>Banho relaxante</option><option>Tosa higiênica</option><option>Hidratação</option><option>Táxi Dog</option><option>Produtos e acessórios</option>
+          </select><small class="erro" id="erro-servico" role="alert"></small></div>
+        <button type="submit" class="btn btn-escuro">Quero meu desconto</button>
+        <p id="resposta" class="resposta" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-grade">
+    <div><p class="logo"><span class="logo-icone" aria-hidden="true">🐾</span>Pet<span>Viva</span></p><p>Cuidados, amor e bem-estar para o seu pet viver mais feliz todos os dias.</p></div>
+    <div><h3>Navegue</h3><a href="#servicos">Serviços</a><a href="#produtos">Produtos</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></div>
+    <div><h3>Onde estamos</h3><p>Rua das Patinhas, 123<br>Vila Mariana, São Paulo, SP</p></div>
+    <div><h3>Horários</h3><p>Seg a sex: 8h às 19h<br>Sábado: 8h às 17h<br>Domingo: fechado</p></div>
+  </div>
+  <p class="direitos">© 2026 PetViva Pet Shop (empresa fictícia). Desenvolvido com carinho pela LeadUp Digital.</p>
+</footer>
+
+<!-- RF09: botão flutuante de WhatsApp (troque o número em wa.me) -->
+<a class="zap" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20banho%20e%20tosa%20na%20PetViva." target="_blank" rel="noopener" aria-label="Falar com a PetViva no WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11 19.9L3 29l6.300-2A13 13 0 1 0 16 3zm0 23.700c-2 0-3.900-.6-5.500-1.600l-.4-.2-3.700 1.200 1.200-3.600-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.400 3.400c.2.200 2.700 4.100 6.500 5.700 2.400 1 3.300 1.100 4.500.9a3.800 3.800 0 0 0 2.500-1.800 3 3 0 0 0 .2-1.800c-.1-.2-.3-.3-.6-.5z"/></svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
