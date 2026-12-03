@@ -1,138 +1,329 @@
-/* PetViva Pet Shop - estilos (RNF01, RNF03: paleta laranja e marrom do logo) */
-:root{
-  --laranja:#C2570A;      /* contraste AA com texto branco */
-  --laranja-vivo:#F07305;
-  --marrom:#4A2410;
-  --creme:#FDF3EA;
-  --pessego:#FFE6D2;
-  --texto:#5B4437;
-  --branco:#fff;
-  --raio:20px;
+/* ==========================================================================
+   PetViva Pet Shop - estilos
+   RNF01 (responsivo) | RNF03 (paleta laranja e marrom do logo)
+   ========================================================================== */
+
+
+/* 1. VARIÁVEIS
+   ========================================================================== */
+:root {
+  --laranja: #C2570A;        /* contraste AA com texto branco */
+  --laranja-vivo: #F07305;
+  --marrom: #4A2410;
+  --creme: #FDF3EA;
+  --pessego: #FFE6D2;
+  --texto: #5B4437;
+  --branco: #fff;
+
+  --raio: 20px;
+  --sombra: 0 4px 14px rgba(0, 0, 0, 0.06);
+  --sombra-hover: 0 18px 35px rgba(0, 0, 0, 0.14);
+  --transicao: 0.35s ease;
 }
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:Inter,system-ui,sans-serif;color:var(--texto);line-height:1.6;background:var(--branco)}
-h1,h2,h3,.logo{font-family:Poppins,sans-serif;color:var(--marrom);line-height:1.15}
-h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800}
-h1 em{font-style:normal;color:var(--laranja-vivo)}
-h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:700;margin-bottom:.6rem}
-h3{font-size:1.1rem;margin-bottom:.4rem}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--marrom);outline-offset:3px}
-.container{width:min(1120px,92%);margin-inline:auto}
-.centro{text-align:center;margin-top:2rem}
 
-/* Topo e menu (RF06) */
-.topo{position:sticky;top:0;z-index:20;background:rgba(253,243,234,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--pessego)}
-.barra{display:flex;align-items:center;justify-content:space-between;min-height:68px}
-.logo{display:inline-flex;align-items:center;gap:.5rem;font-size:1.4rem;font-weight:800;text-decoration:none}
-.logo span:last-child{color:var(--laranja-vivo)}
-.logo-icone{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--laranja-vivo);font-size:1.1rem}
-.menu{display:flex;align-items:center;gap:1.6rem}
-.menu a{text-decoration:none;font-weight:500}
-.menu a:not(.btn):hover{color:var(--laranja)}
-.menu-btn{display:none;width:44px;height:44px;border:0;border-radius:12px;background:var(--pessego);color:var(--marrom);font-size:1.3rem;cursor:pointer}
 
-/* Botões / CTAs (RNF02) */
-.btn{display:inline-block;padding:.9rem 1.6rem;border:2px solid var(--laranja);border-radius:999px;background:var(--laranja);color:var(--branco);font:600 1rem Inter,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 8px 20px rgba(194,87,10,.25);transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-pequeno{padding:.55rem 1.1rem;font-size:.92rem;box-shadow:none}
-.btn-contorno{background:transparent;color:var(--laranja);box-shadow:none}
-.btn-escuro{width:100%;background:var(--marrom);border-color:var(--marrom);box-shadow:none}
-
-/* Hero (RF01) */
-.hero{background:var(--creme);padding:clamp(2.5rem,7vw,5.5rem) 0}
-.hero-grade{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
-.lead{font-size:1.1rem;margin:1.2rem 0 1.8rem;max-width:46ch}
-.hero-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem}
-.prova strong{color:var(--laranja)}
-.hero-foto{position:relative;aspect-ratio:1;border-radius:46% 54% 50% 50%/50% 46% 54% 50%;box-shadow:0 0 0 14px var(--pessego)}
-.selo{position:absolute;right:-6px;bottom:8%;padding:.7rem 1rem;border-radius:16px;background:var(--laranja);color:var(--branco);font-size:.85rem;line-height:1.3}
-.selo strong{display:block;font:800 1.5rem Poppins,sans-serif}
-
-/* Fotos com fallback: se a imagem não existir, aparece o emoji */
-.foto{display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,var(--pessego),#F9C9A0)}
-.foto::before{content:attr(data-emoji);font-size:4rem;grid-area:1/1}
-.foto img{grid-area:1/1;width:100%;height:100%;object-fit:cover;position:relative}
-.hero-foto img{border-radius:inherit}
-
-/* Seções */
-.secao{padding:clamp(3rem,7vw,5rem) 0}
-.fundo{background:var(--creme)}
-.sub{max-width:60ch;margin-bottom:2rem}
-.grade{display:grid;gap:1.3rem}
-.g4{grid-template-columns:repeat(4,1fr)}
-.g3{grid-template-columns:repeat(3,1fr)}
-.cartao{padding:1.6rem;border:1px solid var(--pessego);border-radius:var(--raio);background:var(--branco)}
-.icone{display:grid;place-items:center;width:52px;height:52px;margin-bottom:1rem;border-radius:14px;background:var(--pessego);font-size:1.5rem}
-.lista{list-style:none;padding:0}
-.lista li{padding-left:1.1rem;border-left:4px solid var(--laranja-vivo)}
-.galeria .foto{aspect-ratio:1;border-radius:var(--raio)}
-.estrelas{color:#B45309;letter-spacing:2px;margin-bottom:.6rem}
-blockquote footer{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--pessego);font-size:.9rem}
-
-/* Formulário (RF03, RF05) */
-.oferta{background:var(--laranja);color:var(--branco);padding:clamp(3rem,7vw,5rem) 0}
-.oferta h2,.oferta .lead{color:var(--branco)}
-.oferta-grade{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.selo-oferta{display:inline-block;margin-bottom:1rem;padding:.3rem .9rem;border-radius:999px;background:rgba(255,255,255,.2);font-weight:600;font-size:.9rem}
-.form{padding:1.8rem;border-radius:24px;background:var(--branco);color:var(--texto);display:grid;gap:1rem}
-.campo{display:grid;gap:.3rem}
-label{font-weight:600;color:var(--marrom);font-size:.92rem}
-input,select{width:100%;padding:.8rem 1rem;border:2px solid var(--pessego);border-radius:12px;background:var(--creme);font:inherit;color:var(--marrom)}
-input:focus,select:focus{border-color:var(--laranja);outline:none}
-input.invalido,select.invalido{border-color:#B3261E}
-.erro{min-height:1.1em;color:#B3261E;font-size:.85rem}
-.resposta{font-weight:600;text-align:center}
-.resposta.ok{color:#1B6E3A}
-.resposta.falha{color:#B3261E}
-
-/* Rodapé */
-.rodape{background:var(--marrom);color:#E9D8CB;padding-top:3rem}
-.rodape .logo{color:var(--branco);margin-bottom:.8rem}
-.rodape h3{color:var(--branco);font-size:.95rem;margin-bottom:.7rem}
-.rodape a{display:block;text-decoration:none;margin-bottom:.3rem}
-.rodape a:hover{color:var(--branco)}
-.rodape-grade{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
-.direitos{margin-top:2.5rem;padding:1.2rem 4%;border-top:1px solid rgba(255,255,255,.15);text-align:center;font-size:.85rem}
-
-/* WhatsApp flutuante (RF09) */
-.zap{position:fixed;right:18px;bottom:18px;z-index:30;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#128C4A;box-shadow:0 8px 22px rgba(0,0,0,.25)}
-
-/* Responsividade (RNF01) */
-@media(max-width:900px){
-  .g4{grid-template-columns:repeat(2,1fr)}
-  .g3,.hero-grade,.oferta-grade{grid-template-columns:1fr}
-  .rodape-grade{grid-template-columns:1fr 1fr}
-  .hero-foto{max-width:420px;margin:0 auto}
+/* 2. RESET E BASE
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
 }
-@media(max-width:700px){
-  .menu-btn{display:block}
-  .menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:1rem 4%;background:var(--creme);border-bottom:1px solid var(--pessego)}
-  .menu.aberto{display:flex}
-  .menu a{padding:.8rem 0}
-  .menu .btn{text-align:center;margin-top:.5rem}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
 }
-@media(max-width:480px){.g4,.rodape-grade{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--texto);
+  line-height: 1.6;
+  background: var(--branco);
+}
+
+h1, h2, h3, .logo {
+  font-family: Poppins, sans-serif;
+  color: var(--marrom);
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  font-weight: 800;
+}
+
+h1 em {
+  font-style: normal;
+  color: var(--laranja-vivo);
+}
+
+h2 {
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--marrom);
+  outline-offset: 3px;
+}
+
+
+/* 3. LAYOUT E UTILITÁRIOS
+   ========================================================================== */
+.container {
+  width: min(1120px, 92%);
+  margin-inline: auto;
+}
+
+.secao {
+  padding: clamp(3rem, 7vw, 5rem) 0;
+}
+
+.fundo {
+  background: var(--creme);
+}
+
+.sub {
+  max-width: 60ch;
+  margin-bottom: 2rem;
+}
+
+.centro {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.grade {
+  display: grid;
+  gap: 1.3rem;
+}
+
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.g4 { grid-template-columns: repeat(4, 1fr); }
+
+.cartao {
+  padding: 1.6rem;
+  border: 1px solid var(--pessego);
+  border-radius: var(--raio);
+  background: var(--branco);
+}
+
+
+/* 4. TOPO E MENU (RF06)
+   ========================================================================== */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(253, 243, 234, 0.96);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--pessego);
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.logo span:last-child {
+  color: var(--laranja-vivo);
+}
+
+.logo-icone {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--laranja-vivo);
+  font-size: 1.1rem;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu a:not(.btn):hover {
+  color: var(--laranja);
+}
+
+.menu-btn {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--pessego);
+  color: var(--marrom);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+
+/* 5. BOTÕES / CTAs (RNF02)
+   ========================================================================== */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  border: 2px solid var(--laranja);
+  border-radius: 999px;
+  background: var(--laranja);
+  color: var(--branco);
+  font: 600 1rem Inter, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(194, 87, 10, 0.25);
+  transition: transform 0.15s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-pequeno {
+  padding: 0.55rem 1.1rem;
+  font-size: 0.92rem;
+  box-shadow: none;
+}
+
+.btn-contorno {
+  background: transparent;
+  color: var(--laranja);
+  box-shadow: none;
+}
+
+.btn-escuro {
+  width: 100%;
+  background: var(--marrom);
+  border-color: var(--marrom);
+  box-shadow: none;
+}
+
+
+/* 6. HERO (RF01)
+   ========================================================================== */
+.hero {
+  background: var(--creme);
+  padding: clamp(2.5rem, 7vw, 5.5rem) 0;
+}
+
+.hero-grade {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.lead {
+  font-size: 1.1rem;
+  margin: 1.2rem 0 1.8rem;
+  max-width: 46ch;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.prova strong {
+  color: var(--laranja);
+}
+
+.hero-foto {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 46% 54% 50% 50% / 50% 46% 54% 50%;
+  box-shadow: 0 0 0 14px var(--pessego);
+}
+
+.hero-foto img {
+  border-radius: inherit;
+}
+
+.selo {
+  position: absolute;
+  right: -6px;
+  bottom: 8%;
+  padding: 0.7rem 1rem;
+  border-radius: 16px;
+  background: var(--laranja);
+  color: var(--branco);
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.selo strong {
+  display: block;
+  font: 800 1.5rem Poppins, sans-serif;
+}
+
+
+/* 7. FOTOS COM FALLBACK (se a imagem não existir, aparece o emoji)
+   ========================================================================== */
+.foto {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--pessego), #F9C9A0);
+}
+
+.foto::before {
+  content: attr(data-emoji);
+  font-size: 4rem;
+  grid-area: 1 / 1;
+}
+
+.foto img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+}
+
+
+/* 8. SERVIÇOS
+   ========================================================================== */
 .servicos {
-  padding: 80px 20px;
+  padding: clamp(3rem, 7vw, 5rem) 0;
   text-align: center;
 }
 
-.servicos h2 {
-  font-size: 2.2rem;
-  margin-bottom: 8px;
-}
-
 .servicos-sub {
-  color: #6b6b6b;
-  margin-bottom: 48px;
+  margin: 0 auto 3rem;
 }
 
 .servicos-grid {
-  max-width: 1100px;
-  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 28px;
@@ -140,31 +331,32 @@ input.invalido,select.invalido{border-color:#B3261E}
 
 .card-servico {
   position: relative;
-  background: #fff;
-  border-radius: 20px;
   padding: 36px 28px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
-  border: 1px solid #f0f0f0;
   overflow: hidden;
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  background: var(--branco);
+  border: 1px solid var(--pessego);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  transition: transform var(--transicao), box-shadow var(--transicao);
 }
 
 /* faixa colorida que aparece no topo ao passar o mouse */
 .card-servico::before {
   content: "";
   position: absolute;
-  top: 0; left: 0;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 5px;
-  background: linear-gradient(90deg, #ff8a5c, #ffc371);
+  background: linear-gradient(90deg, var(--laranja-vivo), #FFC371);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 0.35s ease;
+  transition: transform var(--transicao);
 }
 
 .card-servico:hover {
-  transform: translateY(-12px);
-  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.14);
+  transform: translateY(-10px);
+  box-shadow: var(--sombra-hover);
 }
 
 .card-servico:hover::before {
@@ -172,21 +364,21 @@ input.invalido,select.invalido{border-color:#B3261E}
 }
 
 .card-icone {
-  width: 70px;
-  height: 70px;
-  margin: 0 auto 18px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2rem;
-  background: #fff3ec;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
   border-radius: 50%;
-  transition: transform 0.35s ease, background 0.35s ease;
+  background: var(--creme);
+  font-size: 2rem;
+  transition: transform var(--transicao), background var(--transicao);
 }
 
 .card-servico:hover .card-icone {
   transform: scale(1.1) rotate(-6deg);
-  background: #ffe3d3;
+  background: var(--pessego);
 }
 
 .card-servico h3 {
@@ -194,14 +386,12 @@ input.invalido,select.invalido{border-color:#B3261E}
 }
 
 .card-servico p {
-  color: #6b6b6b;
-  line-height: 1.6;
   margin-bottom: 18px;
 }
 
 .card-link {
   font-weight: 600;
-  color: #ff7a45;
+  color: var(--laranja);
   text-decoration: none;
   transition: letter-spacing 0.3s ease;
 }
@@ -210,11 +400,342 @@ input.invalido,select.invalido{border-color:#B3261E}
   letter-spacing: 0.5px;
 }
 
-/* respeita quem prefere menos animação */
+
+/* 9. PRODUTOS (RF10) - foto em cima, texto embaixo
+   ========================================================================== */
+.produto-card {
+  overflow: hidden;
+  background: var(--branco);
+  border: 1px solid var(--pessego);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  transition: transform var(--transicao), box-shadow var(--transicao);
+}
+
+.produto-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--sombra-hover);
+}
+
+.produto-foto {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--pessego);
+}
+
+.produto-foto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.produto-card:hover .produto-foto img {
+  transform: scale(1.06);
+}
+
+.produto-info {
+  padding: 20px 18px 24px;
+  text-align: center;
+}
+
+.produto-info h3 {
+  margin-bottom: 6px;
+}
+
+
+/* 10. DIFERENCIAIS
+   ========================================================================== */
+.lista {
+  list-style: none;
+  padding: 0;
+}
+
+.lista li {
+  padding-left: 1.1rem;
+  border-left: 4px solid var(--laranja-vivo);
+}
+
+
+/* 11. GALERIA (RF08)
+   /* 11. GALERIA (RF08)
+   ========================================================================== */
+.galeria .foto {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border: 6px solid var(--branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  transition: transform var(--transicao), box-shadow var(--transicao);
+}
+
+.galeria .foto img {
+  transition: transform 0.6s ease;
+}
+
+.galeria .foto:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--sombra-hover);
+}
+
+.galeria .foto:hover img {
+  transform: scale(1.08);
+}
+
+/* legenda sobre a foto */
+.galeria figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  gap: 2px;
+  padding: 3rem 1rem 1rem;
+  background: linear-gradient(to top, rgba(74, 36, 16, 0.85), transparent);
+  color: var(--branco);
+  text-align: left;
+}
+
+.galeria figcaption strong {
+  font: 700 1.05rem Poppins, sans-serif;
+}
+
+.galeria figcaption span {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* 12. DEPOIMENTOS (RF07)
+   ========================================================================== */
+.estrelas {
+  color: #B45309;
+  letter-spacing: 2px;
+  margin-bottom: 0.6rem;
+}
+
+blockquote footer {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--pessego);
+  font-size: 0.9rem;
+}
+
+
+/* 13. OFERTA E FORMULÁRIO (RF03, RF05)
+   ========================================================================== */
+.oferta {
+  background: var(--laranja);
+  color: var(--branco);
+  padding: clamp(3rem, 7vw, 5rem) 0;
+}
+
+.oferta h2,
+.oferta .lead {
+  color: var(--branco);
+}
+
+.oferta-grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.selo-oferta {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.8rem;
+  border-radius: 24px;
+  background: var(--branco);
+  color: var(--texto);
+}
+
+.campo {
+  display: grid;
+  gap: 0.3rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--marrom);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--pessego);
+  border-radius: 12px;
+  background: var(--creme);
+  font: inherit;
+  color: var(--marrom);
+}
+
+input:focus,
+select:focus {
+  border-color: var(--laranja);
+  outline: none;
+}
+
+input.invalido,
+select.invalido {
+  border-color: #B3261E;
+}
+
+.erro {
+  min-height: 1.1em;
+  font-size: 0.85rem;
+  color: #B3261E;
+}
+
+.resposta {
+  font-weight: 600;
+  text-align: center;
+}
+
+.resposta.ok    { color: #1B6E3A; }
+.resposta.falha { color: #B3261E; }
+
+
+/* 14. RODAPÉ
+   ========================================================================== */
+.rodape {
+  background: var(--marrom);
+  color: #E9D8CB;
+  padding-top: 3rem;
+}
+
+.rodape .logo {
+  color: var(--branco);
+  margin-bottom: 0.8rem;
+}
+
+.rodape h3 {
+  color: var(--branco);
+  font-size: 0.95rem;
+  margin-bottom: 0.7rem;
+}
+
+.rodape a {
+  display: block;
+  margin-bottom: 0.3rem;
+  text-decoration: none;
+}
+
+.rodape a:hover {
+  color: var(--branco);
+}
+
+.rodape-grade {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.direitos {
+  margin-top: 2.5rem;
+  padding: 1.2rem 4%;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+
+/* 15. WHATSAPP FLUTUANTE (RF09)
+   ========================================================================== */
+.zap {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #128C4A;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+}
+
+
+/* 16. RESPONSIVIDADE (RNF01)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .g4 { grid-template-columns: repeat(2, 1fr); }
+
+  .g3,
+  .hero-grade,
+  .oferta-grade {
+    grid-template-columns: 1fr;
+  }
+
+  .rodape-grade { grid-template-columns: 1fr 1fr; }
+
+  .hero-foto {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .menu-btn { display: block; }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 1rem 4%;
+    background: var(--creme);
+    border-bottom: 1px solid var(--pessego);
+  }
+
+  .menu.aberto { display: flex; }
+
+  .menu a { padding: 0.8rem 0; }
+
+  .menu .btn {
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .g4,
+  .rodape-grade {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* 17. ACESSIBILIDADE: MENOS ANIMAÇÃO
+   ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  .btn,
   .card-servico,
   .card-servico::before,
-  .card-icone {
+  .card-icone,
+  .card-link,
+  .produto-card,
+  .produto-foto img {
     transition: none;
   }
 }
