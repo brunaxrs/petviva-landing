@@ -59,3 +59,25 @@
     form.reset();
   });
 })();
+
+  // Troque pelo seletor da sua imagem ou do contêiner dela
+  const SELETOR = '.hero img';
+
+  const emojis = ['🐶', '🐕', '🐩', '🐾', '🦴'];
+
+  document.addEventListener('pointerdown', (e) => {
+    if (!e.target.closest(SELETOR)) return;
+
+    for (let i = 0; i < 6; i++) {
+      const el = document.createElement('span');
+      el.className = 'pet-emoji';
+      el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      el.style.left = e.clientX + 'px';
+      el.style.top = e.clientY + 'px';
+      el.style.setProperty('--dx', (Math.random() * 160 - 80) + 'px');
+      el.style.setProperty('--dy', (-60 - Math.random() * 120) + 'px');
+      el.style.setProperty('--rot', (Math.random() * 60 - 30) + 'deg');
+      document.body.appendChild(el);
+      el.addEventListener('animationend', () => el.remove());
+    }
+  });
