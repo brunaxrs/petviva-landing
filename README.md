@@ -92,13 +92,5 @@ Não precisa instalar nada. Se preferir, use a extensão **Live Server** no VS C
 
 Foi aplicada uma pesquisa via **Google Forms**, com no mínimo 20 participantes, para apoiar as decisões de conteúdo e design da página.
 
-## 👩‍💻 Autora
-
-**Bruna** — Desenvolvedora júnior focada em web e aplicações responsivas
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brunaxrs)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-USUARIO)
-
----
 
 > Projeto acadêmico. A PetViva Pet Shop e a LeadUp Digital são empresas fictícias.
